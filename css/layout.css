@@ -298,7 +298,9 @@
 }
 .footer__brand { display: grid; gap: 18px; align-content: start; }
 .footer__brand img { height: 34px; width: auto; }
-.footer h4 {
+/* títulos do rodapé são h2 (ordem correta de títulos), com a aparência de rótulo pequeno */
+.footer h2 {
+  font-family: var(--font-body); line-height: 1.65;
   font-size: .72rem; letter-spacing: .18em; text-transform: uppercase;
   color: #fff; margin-bottom: 18px; font-weight: 700;
 }
