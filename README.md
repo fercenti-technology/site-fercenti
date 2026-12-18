@@ -121,7 +121,7 @@ Depois, abra **http://localhost:5500** no navegador.
 1. **Alterar** os arquivos localmente.
 2. **Validar** no navegador (`localhost:5500`), no computador e no celular.
 3. **Registrar** a versão com um commit no Git e enviar ao GitHub.
-4. **Publicar** na Hostinger, enviando somente `index.html`, `css/`, `js/` e `assets/`.
+4. **Publicar** na Hostinger, enviando as páginas (`index.html`, `404.html`, `servicos/`, `portfolio/`), `css/`, `js/`, `assets/`, `robots.txt`, `sitemap.xml` e `.htaccess` (redirecionamentos e página de erro).
 
 ### Guia rápido de edição
 

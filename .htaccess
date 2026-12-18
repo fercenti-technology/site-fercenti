@@ -1,0 +1,16 @@
+# =========================================================
+# Regras do servidor (Hostinger)
+# =========================================================
+
+RewriteEngine On
+
+# Uma única versão do site: www -> sem www (evita conteúdo duplicado no Google)
+RewriteCond %{HTTP_HOST} ^www\.fercenti\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://fercenti.com.br/$1 [R=301,L]
+
+# /index.html e /pasta/index.html -> endereço limpo (/ e /pasta/)
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+
+# Página de erro com a cara da Fercenti
+ErrorDocument 404 /404.html
