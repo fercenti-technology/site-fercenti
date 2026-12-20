@@ -14,3 +14,17 @@ RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
 
 # Página de erro com a cara da Fercenti
 ErrorDocument 404 /404.html
+
+# Cabeçalhos de segurança
+<IfModule mod_headers.c>
+  # Navegador só acessa o site por HTTPS durante 1 ano
+  Header always set Strict-Transport-Security "max-age=31536000"
+  # Não "adivinha" o tipo dos arquivos (evita executar o que não é script)
+  Header always set X-Content-Type-Options "nosniff"
+  # Impede que outro site exiba o nosso dentro de um quadro (clickjacking)
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # Ao sair para outro site, envia só o domínio, não o endereço completo
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Bloqueia recursos do navegador que o site não usa
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+</IfModule>
