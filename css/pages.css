@@ -227,12 +227,25 @@
 .faq__answer p + p { margin-top: 10px; }
 .faq__answer > :last-child { margin-bottom: 22px; }
 
+/* ---------- Texto legal (política de privacidade) ---------- */
+.legal { display: grid; grid-template-columns: 280px minmax(0, 72ch); gap: clamp(36px, 6vw, 90px); align-items: start; }
+.legal__toc { position: sticky; top: calc(var(--header-h) + 24px); }
+.legal__toc ul { display: grid; gap: 10px; font-size: .92rem; color: var(--cinza-azulado); }
+.legal__toc a { transition: color .25s; }
+.legal__toc a:hover { color: var(--verde); }
+.legal__text { display: grid; gap: clamp(32px, 4vw, 44px); overflow-wrap: anywhere; }
+.legal__text section { display: grid; gap: 14px; scroll-margin-top: 24px; }
+.legal__text h2 { font-size: clamp(1.35rem, 2.4vw, 1.7rem); line-height: 1.25; color: var(--azul-petroleo); }
+.legal__text ul { list-style: disc; padding-left: 22px; display: grid; gap: 8px; }
+.legal__text li::marker { color: var(--verde); }
+.legal__text a { color: var(--verde); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
 /* =========================================================
    RESPONSIVO
    ========================================================= */
 @media (max-width: 960px) {
-  .audience, .faq { grid-template-columns: 1fr; }
-  .faq__head { position: static; }
+  .audience, .faq, .legal { grid-template-columns: 1fr; }
+  .faq__head, .legal__toc { position: static; }
   .services-grid, .portfolio-grid--teaser { grid-template-columns: 1fr 1fr; }
   .portfolio-grid--teaser .portfolio-card:nth-child(3) { display: none; }
 }
