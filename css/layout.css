@@ -356,6 +356,8 @@
   .nav__links a { font-family: var(--font-display); font-size: 2rem; color: #fff; }
   .solutions__grid { grid-template-columns: 1fr; }
   .hero__bar .container > :nth-child(2) { display: none; }
+  /* links do rodapé à esquerda, longe do botão flutuante do WhatsApp */
+  .footer__bottom { justify-content: flex-start; column-gap: 20px; }
 }
 
 @media (max-width: 520px) {

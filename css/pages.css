@@ -227,7 +227,7 @@
 .faq__answer p + p { margin-top: 10px; }
 .faq__answer > :last-child { margin-bottom: 22px; }
 
-/* ---------- Texto legal (política de privacidade) ---------- */
+/* ---------- Texto legal (política de privacidade e termos de serviço) ---------- */
 .legal { display: grid; grid-template-columns: 280px minmax(0, 72ch); gap: clamp(36px, 6vw, 90px); align-items: start; }
 .legal__toc { position: sticky; top: calc(var(--header-h) + 24px); }
 .legal__toc ul { display: grid; gap: 10px; font-size: .92rem; color: var(--cinza-azulado); }
